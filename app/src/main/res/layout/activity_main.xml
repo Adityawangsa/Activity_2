@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".MainActivity">
+
+    <Button
+        android:id="@+id/button_explicit"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginTop="100dp"
+        android:onClick="handleExplicit"
+        android:text="RADIO BUTTON" />
+
+    <Button
+        android:id="@+id/button_implicit"
+        android:layout_width="match_parent"
+        android:onClick="handleImplicit"
+        android:layout_height="52dp"
+        android:text="LIST VIEW" />
+
+    <Button
+        android:id="@+id/button_extra"
+        android:layout_width="match_parent"
+        android:onClick="handleIntentExtra"
+        android:layout_height="52dp"
+        android:text="DIALOG MESSAGE" />
+</LinearLayout>
